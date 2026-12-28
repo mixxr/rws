@@ -1,6 +1,17 @@
 import fs from "fs";
 import path from "path";
 
+function extractParentName(filePath) {
+  const normalized = path.normalize(filePath);
+  const parentDir = path.dirname(normalized);
+
+  if (!parentDir || parentDir === "." || parentDir === path.sep) {
+    return "";
+  }
+
+  return path.basename(parentDir);
+}
+
 function loadCSV(filePath) {
   const rows = fs.readFileSync(filePath, "utf8").trim().split("\n");
   rows.shift(); // remove header
@@ -44,15 +55,16 @@ function compareFiles(file1Path, file2Path, createFallFile = false, writeAllFile
 
   const now = new Date();
   const stamp = now.toISOString().replace(/[:.]/g, "-");
+  const parentName = extractParentName(file1Path);
 
   if (createFallFile && fallRows.length > 0) {
-    const outName = `fall-${stamp}.csv`;
+    const outName = `fall-${parentName}-${stamp}.csv`;
     fs.writeFileSync(outName, "isin;name;ask_old;ask_new;diff_percent;flag\n" + fallRows.join("\n"));
     console.log(`\nCreated ${outName} with ${fallRows.length} falling rows.`);
   }
 
   if (writeAllFile && allRows.length > 0) {
-    const outName = `diff-${stamp}.csv`;
+    const outName = `diff-${parentName}-${stamp}.csv`;
     fs.writeFileSync(outName, "isin;name;ask_old;ask_new;diff_percent;flag\n" + allRows.join("\n"));
     console.log(`\nCreated ${outName} with ${allRows.length} rows.`);
   }

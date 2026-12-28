@@ -1,0 +1,54 @@
+isin;name;ask_old;ask_new;diff_percent;flag
+XS3390216789;FTSE MIB, Kospi 200, S&P 500 - 1.02% mensile;842.94;872.01;3.45%;+
+XS3407994451;Euro Stoxx 50, Kospi 200, S&P 500 - 3.38% trimestrale;973.36;992.01;1.92%;+
+NLBNPIT303F2;Certificato NLBNPIT303F2 - Coupon: -% (-% p.a.) - Barrier: -%;98.87;99.38;0.52%;+
+NLBNPIT2XBR3;Banco BPM, Kering, Moncler, STMicroelectronics Premi Fissi Cash Collect - Coupon: 1.27% (-% p.a.) - Barrier: 55%;68.88;66.46;-3.51%;-
+NLBNPIT303A3;Intel, Meta Platforms, Nvidia, Tesla Protection Booster Cash Collect - Coupon: 1.47% (-% p.a.) - Barrier: 50%;85.43;89.26;4.48%;+
+NLBNPIT305S0;Broadcom Intel Nvidia Oracle - Coupon: 1.89% (-% p.a.) - Barrier: 45%;70.22;75.74;7.86%;+
+NLBNPIT304J2;Enel | Poste Italiane | Leonardo - Coupon: 0.98% (11.76% p.a.) - Barrier: 60%;102.67;102.5;-0.17%;-
+NLBNPIT304L8;Certificato NLBNPIT304L8 - Coupon: -% (-% p.a.) - Barrier: -%;98.34;98.96;0.63%;+
+NLBNPIT300H4;Stellantis - Coupon: 0.90% (10.80% p.a.) - Barrier: 60%;33.46;31.59;-5.59%;-
+NLBNPIT30549;Certificato NLBNPIT30549 - Coupon: -% (-% p.a.) - Barrier: -%;60.78;63.1;3.82%;+
+NLBNPIT30374;Certificato NLBNPIT30374 - Coupon: -% (-% p.a.) - Barrier: -%;68.82;65.82;-4.36%;-
+NLBNPIT305Z5;SpaceX - Coupon: 0.97% (11.64% p.a.) - Barrier: 40%;1.01454;1.01455;0.00%;+
+NLBNPIT304N4;ASML Holdings | Stellantis | CommerzBank | Siemens Energy - Coupon: 1.65% (-% p.a.) - Barrier: 45%;74.13;70.71;-4.61%;-
+NLBNPIT300U7;Certificato NLBNPIT300U7 - Coupon: -% (-% p.a.) - Barrier: -%;98.64;101.09;2.48%;+
+NLBNPIT30721;Airbag Banco BPM, Barclays, Société Générale, UniCredit - .87% m.;94.52;94.48;-0.04%;-
+NLBNPIT305X0;SPACEX Protection Booster  - Coupon: 1% (12% p.a.) - Barrier: 40%;1.03493;1.03567;0.07%;+
+NLBNPIT305C4;Banco BPM, Siemens Energy, Stellantis, STM Low Barrier - Coupon: 1.65% (-% p.a.) - Barrier: 35%;78.54;75.57;-3.78%;-
+NLBNPIT305L5;Certificato NLBNPIT305L5 - Coupon: -% (-% p.a.) - Barrier: -%;90.65;91.61;1.06%;+
+NLBNPIT300C5;Certificato NLBNPIT300C5 - Coupon: -% (-% p.a.) - Barrier: -%;101.48;101.49;0.01%;+
+NLBNPIT304X3;EURO STOXX 50, FTSE MIB Index, S&P 500 - Coupon: 0.6% (-% p.a.) - Barrier: 65%;99.25;99.68;0.43%;+
+NLBNPIT305Y8;SPACEX Low Barrier Cash Collect - 0.95% - Barrier: 30%;1.05042;1.0508;0.04%;+
+NLBNPIT303V9;Banco BPM, BPER Banca, Finecobank, Intesa Sanpaolo Maxi Cash Collect - Coupon: 0.33% (-% p.a.) - Barrier: -%;80.48;80.94;0.57%;+
+NLBNPIT304W5;EURO STOXX Banks, EURO STOXX (Utilities), ESTX (Technology), ESTX (Insurance) Memory Cash Collect - Coupon: 1% - Barrier: 60%;93.87;95.1;1.31%;+
+NLBNPIT300T9;Tesla - Coupon: 1.12% (13.44% p.a.) - Barrier: 60%;93.19;93.99;0.86%;+
+NLBNPIT304V7;EURO STOXX Banks, Nasdaq 100 Index, Nikkei 225, S&P 500 - Coupon: -% (-% p.a.) - Barrier: -%;98.23;99.08;0.87%;+
+NLBNPIT304D5;Certificato NLBNPIT304D5 - Coupon: -% (-% p.a.) - Barrier: -%;99.8;99.5;-0.30%;-
+XS3439538102;Euro Stoxx Banks, Nasdaq 100, Nikkei 225, S&P 500 Memory Cash Collect - Coupon: 0.95% - Barrier: 60%;98.09;98.77;0.69%;+
+NLBNPIT303O4;Certificato NLBNPIT303O4 - Coupon: -% (-% p.a.) - Barrier: -%;59.48;55.37;-6.91%;-
+NLBNPIT304S3;Bayer | Eli Lilly | Merck & co - Coupon: 1.15% (13.80% p.a.) - Barrier: 55%;106.48;106.4;-0.08%;-
+NLBNPIT304K0;ERG, Fincantieri, Snam, STMicroelectronics - Coupon: 1.31% (-% p.a.) - Barrier: 50%;95.56;97.41;1.94%;+
+NLBNPIT306T6;Enel, Siemens Energy, Veolia Environnement Premi Fissi Cash Collect Callable - 1% me. - Barrier: 50%;95.97;97.5;1.59%;+
+NLBNPIT303Y3;Certificato NLBNPIT303Y3 - Coupon: -% (-% p.a.) - Barrier: -%;79.73;80.93;1.51%;+
+NLBNPIT305D2;Infineon Intel Micron - Low Barrier Cash Collect - Coupon: 2.15% (-% p.a.) - Barrier: 30%;80.97;84.86;4.80%;+
+NLBNPIT305W2;SPACEX Low Barrier Cash Collect - 1.15% - Barrier: 40%;1.04247;1.04325;0.07%;+
+NLBNPIT2TQK4;Boeing, Dassault, Leonardo, Rheinmetall - Premi Fissi Cash Collect - Coupon: -% (-% p.a.) - Barrier: -%;50.47;47.6;-5.69%;-
+NLBNPIT30507;EURO STOXX 50, S&P 500, iShares MSCI China ETF, iShares MSCI South Korea - Memory Cash Collect - Coupon: 1.40% (-% p.a.) - Barrier: 60%;95.55;97.57;2.11%;+
+NLBNPIT305I1;Generali, Enel, Eni, Poste Italiane Enjoy - Coupon: 0.85% (-% p.a.) - Barrier: 60%;98.43;98.64;0.21%;+
+NLBNPIT1R379;CAC 40 ESG, EURO STOXX 50 ESG Memory Cash Collect - Coupon: 1.4% (5.6% p.a.) - Barrier: 70%;99.73;99.73;0.00%;+
+NLBNPIT304Y1;EURO STOXX Banks, S&P 500 - Coupon: -% (-% p.a.) - Barrier: -%;99.41;99.81;0.40%;+
+NLBNPIT30614;SpaceX Tesla - Premi Fissi Cash Collect - Coupon: 1.09% (-% p.a.) - Barrier: 40%;1.02364;1.02635;0.26%;+
+NLBNPIT30333;Enel, Leonardo, Moncler, Snam Protection Booster - Coupon: 0.9% (-% p.a.) - Barrier: 55%;82.36;82.12;-0.29%;-
+NLBNPIT303W7;Axa, Banco Santander, Intesa Sanpaolo, Zurich Insurance Group Maxi Cash Collect - Coupon: 0.33% (8.25 p.a.) - Barrier: -%;84.4;84.99;0.70%;+
+NLBNPIT304Z8;EURO STOXX 50, FTSE MIB Index, Kospi 200, Nikkei 225 Memory Cash Collect - Coupon: 1.30% (-% p.a.) - Barrier: 50%;88.87;91.21;2.63%;+
+NLBNPIT30770;EURO STOXX 50, NIKKEI 225, S&P 500 - 1.5% 3 m.;99.94;100.51;0.57%;+
+NLBNPIT30622;SpaceMobile, Planet Labs, SpaceX - Coupon: 1.7% (20.4% p.a.) - Barrier: 40%;788.9;797.52;1.09%;+
+NLBNPIT304Q7;Alphabet | Microsoft | C3.AI - Coupon: 1.6% (19.80% p.a.) - Barrier: 45%;75.6;77.64;2.70%;+
+NLBNPIT305R2;Burberry, Richemont, Kering, Moncler Enjoy - Coupon: 1% (-% p.a.) - Barrier: 50%;81.61;80.06;-1.90%;-
+NLBNPIT304M6;Fincantieri, Rheinmetall, The Boeing Co - Coupon: 1.25% (-% p.a.) - Barrier: 55%;84.92;83.21;-2.01%;-
+NLBNPIT305V4;EchoStar Intuitive Machines Planet Labs - Enjoy Cash Collect - Coupon: 2.05% (-% p.a.) - Barrier: 30%;74.31;74.58;0.36%;+
+NLBNPIT303P1;Certificato NLBNPIT303P1 - Coupon: -% (-% p.a.) - Barrier: -%;99.7;99.71;0.01%;+
+NLBNPIT30358;Certificato NLBNPIT30358 - Coupon: -% (-% p.a.) - Barrier: -%;105.27;104.87;-0.38%;-
+NLBNPIT21T57;Mercedes, Ford, Tesla Step-Down Cash Collect - Coupon: 1.2% (-% p.a.) - Barrier: 50%;70.83;67.52;-4.67%;-
+NLBNPIT305N1;Google, C3.ai, Meta Enjoy - Coupon: 1.5% (18% p.a.) - Barrier: 50%;74.57;77.7;4.20%;+
